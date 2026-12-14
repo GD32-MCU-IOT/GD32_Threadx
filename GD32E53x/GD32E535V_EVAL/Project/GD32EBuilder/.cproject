@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<?fileVersion 4.0.0?><cproject storage_type_id="org.eclipse.cdt.core.XmlProjectDescriptionStorage">
+	<storageModule moduleId="org.eclipse.cdt.core.settings">
+		<cconfiguration id="com.gigadevice.mbs.arm.configuration.debug.1220644957.384936687">
+			<storageModule buildSystemId="org.eclipse.cdt.managedbuilder.core.configurationDataProvider" id="com.gigadevice.mbs.arm.configuration.debug.1220644957.384936687" moduleId="org.eclipse.cdt.core.settings" name="GD32E535V_EVAL">
+				<externalSettings />
+				<extensions>
+					<extension id="org.eclipse.cdt.core.ELF" point="org.eclipse.cdt.core.BinaryParser" />
+					<extension id="org.eclipse.cdt.core.GASErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GmakeErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GLDErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.CWDLocator" point="org.eclipse.cdt.core.ErrorParser" />
+					<extension id="org.eclipse.cdt.core.GCCErrorParser" point="org.eclipse.cdt.core.ErrorParser" />
+				</extensions>
+			</storageModule>
+			<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+				<configuration artifactName="${ProjName}" buildArtefactType="org.eclipse.cdt.build.core.buildArtefactType.exe" buildProperties="org.eclipse.cdt.build.core.buildArtefactType=org.eclipse.cdt.build.core.buildArtefactType.exe,org.eclipse.cdt.build.core.buildType=org.eclipse.cdt.build.core.buildType.debug" cleanCommand="${command_rm} -rf" description="" id="com.gigadevice.mbs.arm.configuration.debug.1220644957.384936687" name="GD32E535V_EVAL" optionalBuildProperties="" parent="com.gigadevice.mbs.arm.configuration.debug" postbuildStep="arm-none-eabi-objcopy -O binary &quot;${ProjName}.elf&quot;  &quot;${ProjName}.bin&quot;; arm-none-eabi-objdump -D &quot;${ProjName}.elf&quot; &gt;  &quot;${ProjName}.dump&quot;; arm-none-eabi-objcopy -O ihex &quot;${ProjName}.elf&quot; &quot;${ProjName}.hex&quot;" prebuildStep="">
+					<folderInfo id="com.gigadevice.mbs.arm.configuration.debug.1220644957.384936687." name="/" resourcePath="">
+						<toolChain id="com.gigadevice.mbs.arm.toolChain.elf.debug.307153536" name="GD ARM MCU Toolchain" secondaryOutputs="com.gigadevice.mbs.arm.outputType.objcopy.bin;com.gigadevice.mbs.arm.outputType.size;com.gigadevice.mbs.arm.outputType.objcopy.hex;com.gigadevice.mbs.arm.outputType.objdump.list" superClass="com.gigadevice.mbs.arm.toolChain.elf.debug">
+							<option id="com.gigadevice.mbs.arm.option.targetProcessor.ARMFamily.1986564423" name="ARM Family" superClass="com.gigadevice.mbs.arm.option.targetProcessor.ARMFamily" useByScannerDiscovery="true" value="cortex-m33" valueType="enumerated" />
+							<option id="com.gigadevice.mbs.arm.option.targetProcessor.fpu.abi.537178545" name="Float ABI" superClass="com.gigadevice.mbs.arm.option.targetProcessor.fpu.abi" value="com.gigadevice.mbs.arm.option.targetProcessor.fpu.abi.hard" valueType="enumerated" />
+							<option id="com.gigadevice.mbs.arm.option.targetProcessor.instructionset.1977085692" name="Instruction set" superClass="com.gigadevice.mbs.arm.option.targetProcessor.instructionset" value="com.gigadevice.mbs.arm.option.targetProcessor.instructionset.thumb" valueType="enumerated" />
+							<option id="com.gigadevice.mbs.arm.option.targetProcessor.fpu.unit.1157198740" name="FPU Type" superClass="com.gigadevice.mbs.arm.option.targetProcessor.fpu.unit" value="com.gigadevice.mbs.arm.option.targetProcessor.fpu.unit.fpv5spd16" valueType="enumerated" />
+							<option id="com.gigadevice.mbs.arm.option.targetProcessor.allOptions.836175956" name="All options" superClass="com.gigadevice.mbs.arm.option.targetProcessor.allOptions" useByScannerDiscovery="false" value="-mcpu=cortex-m33 -mthumb -mfloat-abi=hard -mfpu=fpv5-sp-d16" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.targetProcessor.other.752811930" name="Other target flags" superClass="com.gigadevice.mbs.arm.option.targetProcessor.other" useByScannerDiscovery="true" value="" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.optimization.messageLength.290754911" name="Message length (-fmessage-length=0)" superClass="com.gigadevice.mbs.arm.option.optimization.messageLength" useByScannerDiscovery="true" value="true" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.optimization.signedChar.258302621" name="Plain char is signed (-fsigned-char)" superClass="com.gigadevice.mbs.arm.option.optimization.signedChar" useByScannerDiscovery="true" value="true" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.optimization.functionSections.250388126" name="Function sections (-ffunction-sections)" superClass="com.gigadevice.mbs.arm.option.optimization.functionSections" useByScannerDiscovery="true" value="true" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.optimization.dataSections.2147056543" name="Data sections (-fdata-sections)" superClass="com.gigadevice.mbs.arm.option.optimization.dataSections" useByScannerDiscovery="true" value="true" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.optimization.noCommon.1604055531" name="No common unitialized (-fno-common)" superClass="com.gigadevice.mbs.arm.option.optimization.noCommon" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.optimization.PIC.337816628" name="Position independent code (-fPIC)" superClass="com.gigadevice.mbs.arm.option.optimization.PIC" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.optimization.lto.909978192" name="Standard link-time optimizer (-flto)" superClass="com.gigadevice.mbs.arm.option.optimization.lto" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.optimization.other.235148539" name="Other optimization flags" superClass="com.gigadevice.mbs.arm.option.optimization.other" useByScannerDiscovery="true" value="" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.optimization.allOptions.378645439" name="All options" superClass="com.gigadevice.mbs.arm.option.optimization.allOptions" useByScannerDiscovery="false" value="-Os -fmessage-length=0 -fsigned-char -ffunction-sections -fdata-sections" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.syntaxOnly.541160631" name="Check syntax only (-fsyntax-only)" superClass="com.gigadevice.mbs.arm.option.warnings.syntaxOnly" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.allOptions.554455100" name="All options" superClass="com.gigadevice.mbs.arm.option.warnings.allOptions" useByScannerDiscovery="false" value="" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.pedantic.1115406922" name="Strict ISO C (-pedantic)" superClass="com.gigadevice.mbs.arm.option.warnings.pedantic" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.pedanticErrors.1391223305" name="Pedantic warnings as errors (-pedantic-errors)" superClass="com.gigadevice.mbs.arm.option.warnings.pedanticErrors" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.allWarn.1149369516" name="Enable all common warnings (-Wall)" superClass="com.gigadevice.mbs.arm.option.warnings.allWarn" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.extraWarn.183439125" name="Enable some extra warnings (-Wextra)" superClass="com.gigadevice.mbs.arm.option.warnings.extraWarn" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.conversion.547142362" name="Warn for implicit conversions (-Wconversion)" superClass="com.gigadevice.mbs.arm.option.warnings.conversion" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.uninitialized.941717129" name="Warn on uninitialized variables (-Wuninitialised)" superClass="com.gigadevice.mbs.arm.option.warnings.uninitialized" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.unused.1248702458" name="Warn on various unused elements (-Wunused)" superClass="com.gigadevice.mbs.arm.option.warnings.unused" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.toErrors.1250129650" name="Generate errors instead of warnings (-Werror)" superClass="com.gigadevice.mbs.arm.option.warnings.toErrors" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.noWarn.184101443" name="Inhibit all warnings (-w)" superClass="com.gigadevice.mbs.arm.option.warnings.noWarn" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.warnings.other.1799248274" name="Other warning flags" superClass="com.gigadevice.mbs.arm.option.warnings.other" useByScannerDiscovery="true" value="" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.debugging.level.811509247" name="Debug level" superClass="com.gigadevice.mbs.arm.option.debugging.level" useByScannerDiscovery="true" value="com.gigadevice.mbs.option.toolSettings.debugging.level.max" valueType="enumerated" />
+							<option id="com.gigadevice.mbs.arm.option.debugging.allOptions.832589643" name="All options" superClass="com.gigadevice.mbs.arm.option.debugging.allOptions" useByScannerDiscovery="false" value=" -g3" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.debugging.prof.1066058051" name="Generate prof information (-p)" superClass="com.gigadevice.mbs.arm.option.debugging.prof" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.debugging.gProf.681265473" name="Generate gprof information (-pg)" superClass="com.gigadevice.mbs.arm.option.debugging.gProf" useByScannerDiscovery="true" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.debugging.other.928614256" name="Other debugging flags" superClass="com.gigadevice.mbs.arm.option.debugging.other" useByScannerDiscovery="true" value="" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.outputFile.list.242391475" name="List" superClass="com.gigadevice.mbs.arm.option.outputFile.list" useByScannerDiscovery="false" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.outputFile.dump.941996712" name="Dump" superClass="com.gigadevice.mbs.arm.option.outputFile.dump" useByScannerDiscovery="false" value="false" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.outputFile.map.156131161.1014569376" name="Map" superClass="com.gigadevice.mbs.arm.option.outputFile.map" useByScannerDiscovery="false" value="true" valueType="boolean" />
+							<option id="com.gigadevice.mbs.arm.option.targetMcu.partNo.1889695220" superClass="com.gigadevice.mbs.arm.option.targetMcu.partNo" useByScannerDiscovery="false" value="GD32E535VET7" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.toolChain.name.308388395" name="%option.base.toolChain.name" superClass="com.gigadevice.mbs.arm.option.toolChain.name" useByScannerDiscovery="false" value="GNU Tools for ARM Embedded Processors" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.toolChain.path.596970884" name="%option.base.toolChain.path" superClass="com.gigadevice.mbs.arm.option.toolChain.path" useByScannerDiscovery="false" value="Tools/ARMEmbeddedGCC/bin" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.toolChain.buildToolPath.2143135054" name="%option.base.toolChain.buildToolPath" superClass="com.gigadevice.mbs.arm.option.toolChain.buildToolPath" useByScannerDiscovery="false" value="Tools/BuildTools/2.10-20180103-1919/bin" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.toolChain.prefix.1184673409" name="%option.base.toolChain.prefix" superClass="com.gigadevice.mbs.arm.option.toolChain.prefix" value="arm-none-eabi-" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.toolChain.c.2026653543" name="C Compiler" superClass="com.gigadevice.mbs.arm.option.toolChain.c" value="arm-none-eabi-gcc" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.toolChain.objcopy.2028240401" name="%option.base.toolChain.objcopy" superClass="com.gigadevice.mbs.arm.option.toolChain.objcopy" value="arm-none-eabi-objcopy" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.toolChain.objdump.1126242794" name="%option.base.toolChain.listing" superClass="com.gigadevice.mbs.arm.option.toolChain.objdump" value="arm-none-eabi-objdump" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.toolChain.size.733776016" name="%option.base.toolChain.size" superClass="com.gigadevice.mbs.arm.option.toolChain.size" value="arm-none-eabi-size" valueType="string" />
+							<option id="com.gigadevice.mbs.arm.option.optimization.level.902641711" name="Optimization Level" superClass="com.gigadevice.mbs.arm.option.optimization.level" value="com.gigadevice.mbs.option.toolSettings.optimization.level.size" valueType="enumerated" />
+							<targetPlatform archList="all" binaryParser="org.eclipse.cdt.core.ELF" id="com.gigadevice.mbs.arm.targetPlatform.1873982207" isAbstract="false" osList="all" superClass="com.gigadevice.mbs.arm.targetPlatform" />
+							<builder buildPath="${workspace_loc:/arm}/GD ARM MCU Release" id="com.gigadevice.mbs.arm.builder.686944334" keepEnvironmentInBuildfile="false" managedBuildOn="true" name="Gnu Make Builder" superClass="com.gigadevice.mbs.arm.builder" />
+							<tool id="com.gigadevice.mbs.arm.tool.CCompiler.1228330858" name="GD ARM MCU C Compiler" superClass="com.gigadevice.mbs.arm.tool.CCompiler">
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.gigadevice.mbs.arm.option.CCompiler.includes.paths.929030207" name="Include paths (-I)" superClass="com.gigadevice.mbs.arm.option.CCompiler.includes.paths" useByScannerDiscovery="true" valueType="includePath">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../../GD32E53x_Firmware_Library/CMSIS/GD/GD32E53x/Include&quot;" />
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../../GD32E53x_Firmware_Library/CMSIS&quot;" />
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../../GD32E53x_Firmware_Library/GD32E53x_standard_peripheral/Include&quot;" />
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../&quot;" />
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../Utilities&quot;" />
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../../../Middleware/Third_Party/threadx-6.5.0.202601_rel/common/inc&quot;" />
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../../../../Middleware/Third_Party/threadx-6.5.0.202601_rel/ports/cortex_m33/gnu/inc&quot;" />
+								</option>
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.gigadevice.mbs.arm.option.CCompiler.symbols.defs.480113459" name="Define (-D)" superClass="com.gigadevice.mbs.arm.option.CCompiler.symbols.defs" useByScannerDiscovery="true" valueType="definedSymbols">
+									<listOptionValue builtIn="false" value="USE_STDPERIPH_DRIVER" />
+									<listOptionValue builtIn="false" value="GD32E535" />
+									<listOptionValue builtIn="false" value="GD32E53X" />
+									<listOptionValue builtIn="false" value="FW_DEBUG_ERR_REPORT" />
+									<listOptionValue builtIn="false" value="TX_INCLUDE_USER_DEFINE_FILE" />
+								</option>
+								<option id="com.gigadevice.mbs.arm.option.CCompiler.general.std.1082879810" name="C Standard" superClass="com.gigadevice.mbs.arm.option.CCompiler.general.std" useByScannerDiscovery="false" value="com.gigadevice.mbs.option.toolSettings.CCompiler.std.gnu11" valueType="enumerated" />
+								<inputType id="com.gigadevice.mbs.arm.inputType.CCompiler.187958797" superClass="com.gigadevice.mbs.arm.inputType.CCompiler" />
+							</tool>
+							<tool id="com.gigadevice.mbs.arm.tool.linker.1970864913" name="GD ARM MCU Linker" superClass="com.gigadevice.mbs.arm.tool.linker">
+								<option id="com.gigadevice.mbs.arm.option.linker.general.gcsections.181805190" name="Remove unused sections (-Xlinker --gc-sections)" superClass="com.gigadevice.mbs.arm.option.linker.general.gcsections" useByScannerDiscovery="false" value="true" valueType="boolean" />
+								<option IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false" id="com.gigadevice.mbs.arm.option.linker.general.scriptFile.24352107" name="Linker script (-T)" superClass="com.gigadevice.mbs.arm.option.linker.general.scriptFile" useByScannerDiscovery="false" valueType="stringList">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../gd32e535xE_flash.ld&quot;" />
+								</option>
+								<option id="com.gigadevice.mbs.arm.option.linker.libraries.libs.664687822" name="Libraries (-l)" superClass="com.gigadevice.mbs.arm.option.linker.libraries.libs" useByScannerDiscovery="false" />
+								<option id="com.gigadevice.mbs.arm.option.linker.libraries.paths.2021157193" name="Library search path (-L)" superClass="com.gigadevice.mbs.arm.option.linker.libraries.paths" useByScannerDiscovery="false" />
+								<option id="com.gigadevice.mbs.arm.option.linker.misc.other.1996405953" name="Other linker flags" superClass="com.gigadevice.mbs.arm.option.linker.misc.other" useByScannerDiscovery="false" value="" valueType="string" />
+								<inputType id="com.gigadevice.mbs.arm.inputType.linker.1123134600" superClass="com.gigadevice.mbs.arm.inputType.linker">
+									<additionalInput kind="additionalinputdependency" paths="$(USER_OBJS)" />
+									<additionalInput kind="additionalinput" paths="$(LIBS)" />
+								</inputType>
+							</tool>
+							<tool id="com.gigadevice.mbs.arm.tool.assembler.1846282520" name="GD ARM MCU Assembler" superClass="com.gigadevice.mbs.arm.tool.assembler">
+								<option id="com.gigadevice.mbs.arm.option.assembler.preprocessor.usepreprocessor.715932125" name="Use preprocessor" superClass="com.gigadevice.mbs.arm.option.assembler.preprocessor.usepreprocessor" useByScannerDiscovery="false" value="true" valueType="boolean" />
+								<option id="com.gigadevice.mbs.arm.option.assembler.includes.paths.2057655946" name="Include paths (-I)" superClass="com.gigadevice.mbs.arm.option.assembler.includes.paths" useByScannerDiscovery="true" IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false">
+									<listOptionValue builtIn="false" value="&quot;${ProjDirPath}/../&quot;" />
+								</option>
+								<option id="com.gigadevice.mbs.arm.option.assembler.symbols.defs.965607390" name="Define (-D)" superClass="com.gigadevice.mbs.arm.option.assembler.symbols.defs" useByScannerDiscovery="true" IS_BUILTIN_EMPTY="false" IS_VALUE_EMPTY="false">
+									<listOptionValue builtIn="false" value="TX_INCLUDE_USER_DEFINE_FILE" />
+								</option>
+								<inputType id="com.gigadevice.mbs.arm.inputType.assembler.173807836" superClass="com.gigadevice.mbs.arm.inputType.assembler" />
+								<option id="com.gigadevice.mbs.arm.option.assembler.misc.other.threadx" name="Other assembler flags" superClass="com.gigadevice.mbs.arm.option.assembler.misc.other" useByScannerDiscovery="true" valueType="string" value="-DTX_INCLUDE_USER_DEFINE_FILE -I&quot;${ProjDirPath}/../&quot;" />
+							</tool>
+							<tool id="com.gigadevice.mbs.arm.tool.objcopy.hex.1544513573" name="GD ARM MCU Flash Image(Hex)" superClass="com.gigadevice.mbs.arm.tool.objcopy.hex" />
+							<tool id="com.gigadevice.mbs.arm.tool.objcopy.bin.275822607" name="GD ARM MCU Flash Image(Bin)" superClass="com.gigadevice.mbs.arm.tool.objcopy.bin" />
+							<tool id="com.gigadevice.mbs.arm.tool.objdump.list.103725160" name="GD ARM MCU Listing" superClass="com.gigadevice.mbs.arm.tool.objdump.list" />
+							<tool id="com.gigadevice.mbs.arm.tool.size.179459096" name="GD ARM MCU Print Size" superClass="com.gigadevice.mbs.arm.tool.size" />
+							<tool id="com.gigadevice.mbs.arm.tool.objdump.dump.1143495033" name="GD ARM MCU Dump" superClass="com.gigadevice.mbs.arm.tool.objdump.dump" />
+							<tool id="com.gigadevice.mbs.arm.tool.CppCompiler.1517453711" name="GD ARM MCU C++ Compiler" superClass="com.gigadevice.mbs.arm.tool.CppCompiler" />
+							<tool id="com.gigadevice.mbs.arm.tool.cpp.linker.204830636" name="GD ARM MCU C++ Linker" superClass="com.gigadevice.mbs.arm.tool.cpp.linker" />
+							<tool id="com.gigadevice.mbs.tool.archiver.1298043580" name="GD ARM MCU Archiver" superClass="com.gigadevice.mbs.tool.archiver" />
+							<tool id="com.gigadevice.mbs.arm.tool.objcopy.mot.1910103257" name="GD ARM MCU Flash Image(Mot)" superClass="com.gigadevice.mbs.arm.tool.objcopy.mot" />
+						</toolChain>
+					</folderInfo>
+					<sourceEntries>
+						<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="" excluding="ThreadX/Ports/tx_misra.S" />
+					</sourceEntries>
+				</configuration>
+			</storageModule>
+			<storageModule moduleId="org.eclipse.cdt.core.externalSettings" />
+		</cconfiguration>
+	</storageModule>
+	<storageModule moduleId="cdtBuildSystem" version="4.0.0">
+		<project id="arm.com.gigadevice.mbs.arm.projectType.398851028" name="Executable" projectType="com.gigadevice.mbs.arm.projectType" />
+	</storageModule>
+	<storageModule moduleId="org.eclipse.cdt.core.LanguageSettingsProviders" />
+	<storageModule moduleId="org.eclipse.cdt.make.core.buildtargets" />
+	<storageModule moduleId="refreshScope" versionNumber="2">
+		<configuration configurationName="GD32E535V_EVAL">
+			<resource resourceType="PROJECT" workspacePath="/GD32E535V_EVAL" />
+			<sourceEntries>
+				<entry flags="VALUE_WORKSPACE_PATH|RESOLVED" kind="sourcePath" name="" excluding="ThreadX/Ports/tx_misra.S" />
+			</sourceEntries>
+		</configuration>
+	</storageModule>
+	<storageModule moduleId="scannerConfiguration">
+		<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="" />
+		<scannerConfigBuildInfo instanceId="com.gigadevice.mbs.arm.configuration.debug.1220644957;com.gigadevice.mbs.arm.configuration.debug.1220644957.;com.gigadevice.mbs.arm.tool.CCompiler.2072741458;com.gigadevice.mbs.arm.inputType.CCompiler.674605215">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="" />
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="com.gigadevice.mbs.arm.configuration.debug.1220644957;com.gigadevice.mbs.arm.configuration.debug.1220644957.;com.gigadevice.mbs.arm.tool.CCompiler.1558996551;com.gigadevice.mbs.arm.inputType.CCompiler.523923489">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="" />
+		</scannerConfigBuildInfo>
+		<scannerConfigBuildInfo instanceId="com.gigadevice.mbs.arm.configuration.release.717282951;com.gigadevice.mbs.arm.configuration.release.717282951.;com.gigadevice.mbs.arm.tool.CCompiler.2072741458;com.gigadevice.mbs.arm.inputType.CCompiler.674605215">
+			<autodiscovery enabled="true" problemReportingEnabled="true" selectedProfileId="" />
+		</scannerConfigBuildInfo>
+	</storageModule>
+</cproject>
